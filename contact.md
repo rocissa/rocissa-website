@@ -9,7 +9,7 @@ eleventyNavigation:
 
 ## Membership
 
-[Join ISSA Today](https://www.issa.org/general/register_start.asp){target=_blank}<br>
+[Join ISSA Today](https://www.issa.org/membership){target=_blank}<br>
 Visit the ISSA International site to complete your membership.
 
 [Questions About Membership?](&#109;&#097;&#105;&#108;&#116;&#111;:&#109;&#101;&#109;&#098;&#101;&#114;&#115;&#104;&#105;&#112;&#064;&#114;&#111;&#099;&#105;&#115;&#115;&#097;&#046;&#111;&#114;&#103;)<br>
